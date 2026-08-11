@@ -40,5 +40,17 @@ Make sure you have GCC and GNU Make installed on your system.
 
 ### Build
 To compile the project, run:
+
+## Usage
+
+Run the executable and follow the interactive menu prompts:
+
+```text
+1. Create DATABASE
+2. Display Database
+3. Update DATABASE
+4. Search
+5. Save DATABASE
+Enter your choice: 1
 ```bash
 make
